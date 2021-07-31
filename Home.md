@@ -4,6 +4,6 @@ Welcome to the **mernboilerplate** wiki !!!
 
 Thanks for coming here, if you like this boilerplate do support us by [giving a star](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars)
 
-And if you are interested for latest updates, please [watch this repository](https://docs.github.com/en/get-started/quickstart/be-social#watching-a-repository)
+And if you are interested in getting latest updates, please [watch this repository](https://docs.github.com/en/get-started/quickstart/be-social#watching-a-repository)
 
 One Boilerplate multiple solutions !!!
