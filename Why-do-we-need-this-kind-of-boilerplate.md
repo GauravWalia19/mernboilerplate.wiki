@@ -1,1 +1,1 @@
-.
+The main reason for this kind of boilerplate is the project complexity and make the development to deployment more easier as compare to other MERN boilerplates that you can find on the GitHub. Plus also its very easy to use as its a template repository just click on use template and make your repository code with all the required boilerplate code, no need to clone.
