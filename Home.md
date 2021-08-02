@@ -14,6 +14,13 @@ One Boilerplate multiple solutions !!!
 
 :rocket: Deployment and Scaling Strategies
 
-- [Heroku](https://github.com/GauravWalia19/MernBoilerPlate/wiki/Heroku)
+<ul>
+  <li>
+    <img src="https://image.flaticon.com/icons/png/512/873/873120.png" height="18" width="18"/>
+    <a href="https://github.com/GauravWalia19/MernBoilerPlate/wiki/Heroku">
+      Heroku
+    </a>
+  </li>
+</ul>
 
 :rocket: [FAQ](https://github.com/GauravWalia19/MernBoilerPlate/wiki/FAQ)
