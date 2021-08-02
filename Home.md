@@ -12,6 +12,8 @@ One Boilerplate multiple solutions !!!
 
 :rocket: [Why do we need this kind of boilerplate](https://github.com/GauravWalia19/MernBoilerPlate/wiki/Why-do-we-need-this-kind-of-boilerplate)
 
-:rocket: [Deployment and Scaling Strategies](https://github.com/GauravWalia19/MernBoilerPlate/wiki/Deployment-and-Scaling-Strategies)
+:rocket: Deployment and Scaling Strategies
+
+- [Heroku](https://github.com/GauravWalia19/MernBoilerPlate/wiki/Heroku)
 
 :rocket: [FAQ](https://github.com/GauravWalia19/MernBoilerPlate/wiki/FAQ)
