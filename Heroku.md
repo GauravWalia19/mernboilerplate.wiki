@@ -10,7 +10,15 @@ A best option for the beginner for deployment of MERN stack app
 
 ### :rocket: Local Development and Production Deployment
 
-Use of Procfile
+If you are following this project from a long time, then you know that by default we were having this template in the project.
+
+- Mostly used by beginners
+- for **`development`** we have the script `yarn run dev:mern` to develop and run the whole MERN stack application locally
+- for **`testing`** we support script `yarn run test:mern` to test the MERN stack application
+- for **`deployment`** we have `ProcFile` that will be used for deployment in `production` with the help of Heroku CLI  
+- Doesn't support `automation` as you have to deploy with Heroku CLI every time
+- Used mostly when we only have `master/main` branch
+- You can use this approach with branching as well
 
 ### :rocket: Branching, CI & CD
 
