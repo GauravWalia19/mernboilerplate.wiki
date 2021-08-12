@@ -1,28 +1,39 @@
 A best option for the beginner for deployment of MERN stack app
 
 * [Normal Deployment (For Beginners)](#normal-deployment)
-  * [Local Development and Production Deployment](#rocket-local-development-and-production-deployment)
-  * [Branching, CI & CD](#rocket-branching-ci--cd)
-* [Using Containerisation with Docker](#using-containerisation-with-docker)
+  * [Local Development and Production Deployment with Heroku CLI](#rocket-local-development-and-production-deployment-with-heroku-cli)
+  * [Branching, CI/CD with GitHub Actions and GitHub Heroku Integration](#rocket-branching--ci-cd-with-github-actions-and-github-heroku-integration)
+  * [Branching and CI/CD with GitHub Actions]()
+* [Containerisation with Docker](#containerisation-with-docker)
   * [Docker Compose in Development and Production Deployment](#rocket-docker-compose-in-development-and-production-deployment)
 
 ## Normal Deployment
 
-### :rocket: Local Development and Production Deployment
+### :rocket: Local Development and Production Deployment with Heroku CLI
 
 If you are following this project from a long time, then you know that by default we were having this template in the project.
 
 - Mostly used by beginners
 - for **`development`** we have the script `yarn run dev:mern` to develop and run the whole MERN stack application locally
-- for **`testing`** we support script `yarn run test:mern` to test the MERN stack application
+- for **`testing`** we support script `yarn run test` to test the MERN stack application
 - for **`deployment`** we have `ProcFile` that will be used for deployment in `production` with the help of Heroku CLI  
 - Doesn't support `automation` as you have to deploy with Heroku CLI every time
 - Used mostly when we only have `master/main` branch
 - You can use this approach with branching as well
 
-### :rocket: Branching, CI & CD
+### :rocket: Branching, CI/CD with GitHub Actions and GitHub Heroku Integration
 
-## Using Containerisation with Docker
+- Mostly used by beginners/Intermediate devs
+- Use master/main branch as a production
+- Use dev as development branch where you will merge all the feature branches
+- for **`development`** we have the script `yarn run dev:mern` to develop and run the whole MERN stack application locally
+- for **`testing`** we support script `yarn run test` to test the MERN stack application
+- Supports **`GitHub Actions Workflow`** for CI/CD
+- for **`deployment`** we have `Heroku Integration with GitHub` using `ProcFile` for automated deployment  
+
+### :rocket: Branching and CI/CD with GitHub Actions
+
+## Containerisation with Docker
 
 ### :rocket: Docker Compose in Development and Production Deployment
 
