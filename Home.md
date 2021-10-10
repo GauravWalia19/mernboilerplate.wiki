@@ -10,7 +10,7 @@ One Boilerplate multiple solutions !!!
 
 ## Store
 
-Checkout our [store page]() where we store the applications created via this mernboilerplate
+Checkout our [store page](Store) where we store the applications created via this mernboilerplate
 If you want to list your repository too, then please create an issue will discuss the process there
 
 ## Documentation
