@@ -8,12 +8,11 @@ And if you are interested in getting latest updates, please [watch this reposito
 
 One Boilerplate multiple solutions !!!
 
-## Store
+## :moneybag: Store
 
-Check out our [store page](Store) where we store the applications created via this mernboilerplate
-If you want to list your repository too, then please create an issue will discuss the process there
+Check out our [store page](Store) where we store the applications created via **mernboilerplate**
 
-## Documentation
+## :page_facing_up: Documentation
 
 :rocket: [Why do we need this kind of boilerplate](https://github.com/GauravWalia19/MernBoilerPlate/wiki/Why-do-we-need-this-kind-of-boilerplate)
 
