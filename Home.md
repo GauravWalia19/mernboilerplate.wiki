@@ -12,7 +12,7 @@ One Boilerplate multiple solutions !!!
 
 Check out our [store page](Store) where we store the applications created via **mernboilerplate**
 
-## :page_facing_up: Documentation
+## :page_facing_up: Docs
 
 :rocket: [Why do we need this kind of boilerplate](https://github.com/GauravWalia19/MernBoilerPlate/wiki/Why-do-we-need-this-kind-of-boilerplate)
 
