@@ -20,6 +20,7 @@ If you are following this project from a long time, then you know that by defaul
 - Doesn't support `automation` as you have to deploy with Heroku CLI every time
 - Used mostly when we only have `master/main` branch
 - You can use this approach with branching as well
+- Example: [React-Todo-App](https://github.com/GauravWalia19/React-Todo-App)
 
 ### :rocket: Branching, CI/CD with GitHub Actions and GitHub Heroku Integration
 
@@ -30,8 +31,11 @@ If you are following this project from a long time, then you know that by defaul
 - for **`testing`** we support script `yarn run test` to test the MERN stack application
 - Supports **`GitHub Actions Workflow`** for CI/CD
 - for **`deployment`** we have `Heroku Integration with GitHub` using `ProcFile` for automated deployment  
+- Example: [Free-Algorithms-Books-website](https://github.com/GauravWalia19/Free-Algorithms-Books-website)
 
 ### :rocket: Branching and CI/CD with GitHub Actions
+
+- Example: [HacktoberFest21](https://github.com/TechOUs/HacktoberFest21)
 
 ## Containerisation with Docker
 
